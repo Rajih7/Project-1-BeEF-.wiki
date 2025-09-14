@@ -1,5 +1,5 @@
 ## Step 1: Install BeEF
-sudo apt install beef-xss
+- sudo apt install beef-xss
 
 ## Step 2: Create a test website
 - cd /var/www/html/
